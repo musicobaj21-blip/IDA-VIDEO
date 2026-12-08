@@ -1,0 +1,6 @@
+{
+  "name": "IDA Video Studio",
+  "description": "Generador de videos institucionales con IA para cursos de terapias complementarias (INC) y cursos artísticos (IDA), con B-Roll cinematográfico, locución neuronal en español latino y subtítulos dinámicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
